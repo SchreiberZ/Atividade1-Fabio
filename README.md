@@ -1,0 +1,1 @@
+\# Tarefa do Semestre Atual Repositório destinado à publicação da tarefa realizada na disciplina deste semestre [2, 3]. ## 📋 Descrição Exercício de lógica e versionamento com Git e GitHub. ## 🚀 Como Executar 1\. Abra o arquivo \`index.html\` no seu navegador. 2\. Verifique o console do desenvolvedor para ver os resultados do JavaScript.

@@ -1,0 +1,2 @@
+Erro 404: Arquivo temporario de teste de erros do sistema.
+Erro 500: falha de conexao
